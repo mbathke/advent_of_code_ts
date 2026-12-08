@@ -1,0 +1,13 @@
+{
+  "name": "AdventOfCodeTs",
+  "version": "0.0.1",
+  "description": "App to solve puzzles from Advent of Code",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "node index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
