@@ -46,5 +46,7 @@ try {
   exit(-1)
 }
 
-mod.runTests()
-mod.solvePuzzles()
+{
+  await mod.runTests()
+  await mod.solvePuzzles()
+}
