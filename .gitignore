@@ -157,4 +157,5 @@ vite.config.ts.timestamp-*
 .nx/migrate-runs
 
 # advent of code specific
-./data/*
+# ignore user specific input data, we don't want that in the repository
+data/*
