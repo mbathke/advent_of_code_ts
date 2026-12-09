@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 
-export async function loadFile(path: string): Promise<string | Error | void> {
+export async function loadFile(path: string): Promise<string | Error | undefined> {
   try {
     return readFile(path, 'ascii')
   } catch (err: any) {

@@ -36,3 +36,11 @@ export function parseInput(args: string[]): InputType {
     year: args[0],
   }
 }
+
+export function checkResult(condition: boolean, msg: string) {
+  if (condition) {
+    console.log(`🥳 Condition for ${msg} was successful.`)
+  } else {
+    console.log(`💩 Condition for ${msg} was not successful.`)
+  }
+}
